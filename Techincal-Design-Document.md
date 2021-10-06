@@ -46,3 +46,50 @@ Tujuan utama pada game ini adalah mengumpulkan gold sebanyak-banyaknya dengan ca
 |------|------|
 | **Platform** | Android Mobile |
 | **Programming Language** | C# |
+
+## 3 Technical Feature
+### 3.1 Penambahan gold ketika melakukan klik pada ikon koin
+
+### 3.2 Penambahan gold secara passive seiring berjalannya waktu
+
+### 3.3 Melakukan upgrade pada fitur klik koin untuk meningkatkan jumlah koin yang didapatkan
+
+### 3.4 Melakukan unlock pada role tertentu untuk meningkatkan jumlah koin yang didapatkan seiring berjalannya waktu
+
+### 3.5 Melakukan save progress jumlah gold dan resources yang telah di-unlock dan di-upgrade pada device pengguna
+
+### 3.6 Melakukan load progress dari save file yang sudah disimpan dari device pengguna
+
+### 3.7 Melakukan save progress jumlah gold dan resources yang telah di-unlock dan di-upgrade pada layanan cloud Firebase
+
+### 3.8 Melakukan load progress dari save file yang sudah disimpan dari layanan cloud Firebase
+
+### 3.9 Menampilkan analisis dari pengguna yang memainkan game dengan layanan Firebase
+
+## 4 Technical Design
+### 4.1 Class Diagram
+
+### 4.2 Activity Diagram
+
+## 5 Administrative Data
+### 5.1 Server
+| Item | Value | Note |
+|------|-------|------|
+| Host IP | |
+| Domain name | |
+| Username | |
+| Password | |
+
+### 5.2 Database
+| Item | Value | Note |
+|------|-------|------|
+| Host IP | |
+| Domain name | |
+| Server username | |
+| Server password | |
+| DB username | |
+| DB password | |
+
+## 6 Reusable Codes
+
+## 7 Other Notes
