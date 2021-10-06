@@ -48,23 +48,23 @@ Tujuan utama pada game ini adalah mengumpulkan gold sebanyak-banyaknya dengan ca
 | **Programming Language** | C# |
 
 ## 3 Technical Feature
-### 3.1 Penambahan gold ketika melakukan klik pada ikon koin
+### 3.1 Click for Gold
 
-### 3.2 Penambahan gold secara passive seiring berjalannya waktu
+### 3.2 Passive Gold
 
-### 3.3 Melakukan upgrade pada fitur klik koin untuk meningkatkan jumlah koin yang didapatkan
+### 3.3 Upgrade Click for Gold Value
 
-### 3.4 Melakukan unlock pada role tertentu untuk meningkatkan jumlah koin yang didapatkan seiring berjalannya waktu
+### 3.4 Unlock and Upgrade Role for Passive Gold
 
-### 3.5 Melakukan save progress jumlah gold dan resources yang telah di-unlock dan di-upgrade pada device pengguna
+### 3.5 Local Save
 
-### 3.6 Melakukan load progress dari save file yang sudah disimpan dari device pengguna
+### 3.6 Local Load
 
-### 3.7 Melakukan save progress jumlah gold dan resources yang telah di-unlock dan di-upgrade pada layanan cloud Firebase
+### 3.7 Cloud Save
 
-### 3.8 Melakukan load progress dari save file yang sudah disimpan dari layanan cloud Firebase
+### 3.8 Cloud Load
 
-### 3.9 Menampilkan analisis dari pengguna yang memainkan game dengan layanan Firebase
+### 3.9 Firebase Analytics
 
 ## 4 Technical Design
 ### 4.1 Class Diagram
