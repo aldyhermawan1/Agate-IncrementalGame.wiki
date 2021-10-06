@@ -49,22 +49,39 @@ Tujuan utama pada game ini adalah mengumpulkan gold sebanyak-banyaknya dengan ca
 
 ## 3 Technical Feature
 ### 3.1 Click for Gold
+Ketika ikon koin diklik maka jumlah gold akan ditambah.
+
+Langkah Penyelesaian
 
 ### 3.2 Passive Gold
+Gold akan terus bertambah seiring jalannya waktu.
+
+Langkah Penyelesaian
 
 ### 3.3 Upgrade Click for Gold Value
+Menambahkan jumlah pendapatan gold ketika klik koin.
+
+Langkah Penyelesaian
 
 ### 3.4 Unlock and Upgrade Role for Passive Gold
+Menambahkan jumlah pendapatan gold seiring jalannya waktu.
 
-### 3.5 Local Save
+Langkah Penyelesaian
 
-### 3.6 Local Load
+### 3.5 Local Save & Load
+Melakukan save dan load progress gold dan unlockable resources pada device pengguna.
 
-### 3.7 Cloud Save
+Langkah Penyelesaian
 
-### 3.8 Cloud Load
+### 3.6 Cloud Save & Load
+Melakukan save dan load progress gold dan unlockable resources pada layanan cloud Firebase.
+
+Langkah Penyelesaian
 
 ### 3.9 Firebase Analytics
+Menampilkan analisis pengguna lewat platform Firebase.
+
+Langkah Penyelesaian
 
 ## 4 Technical Design
 ### 4.1 Class Diagram
