@@ -1,5 +1,3 @@
-# Technical Design Document
-
 ## Content Version History
 
 | Time       | Ver | Author        | Changes/improvement                               |
