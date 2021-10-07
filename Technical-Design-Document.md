@@ -102,28 +102,18 @@ Import custom package dari Firebase yaitu FirebaseAnalytics dan lakukan resolve.
 
 ## 4 Technical Design
 ### 4.1 Class Diagram
+![Class Diagram](https://github.com/aldyhermawan1/Agate-IncrementalGame/blob/CloudSave/UMLClassDiagram.png?raw=true)
 
 ### 4.2 Activity Diagram
+![Activity Diagram](https://github.com/aldyhermawan1/Agate-IncrementalGame/blob/CloudSave/UMLActivityDiagram.png?raw=true)
 
 ## 5 Administrative Data
-### 5.1 Server
+
+### 5.1 Database
 | Item | Value | Note |
 |------|-------|------|
-| Host IP | |
-| Domain name | |
-| Username | |
-| Password | |
-
-### 5.2 Database
-| Item | Value | Note |
-|------|-------|------|
-| Host IP | |
-| Domain name | |
-| Server username | |
-| Server password | |
-| DB username | |
-| DB password | |
-
-## 6 Reusable Codes
-
-## 7 Other Notes
+| Domain name | console.firebase.google.com |
+| Server username | email |
+| Server password | password |
+| DB username | email |
+| DB password | password |
